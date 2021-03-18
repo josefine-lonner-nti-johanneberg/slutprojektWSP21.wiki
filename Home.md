@@ -1,0 +1,1 @@
+Idag 18-03-2021 har jag fått det att fungera med min inloggning och registrering. Jag har också en sida där man kan skapa sin egna annons. Det har gått ganska bra idag, jag har haft några problem men de har gått att lösa. Det går framåt och jag kommer nog bli klar med projektet i tid.
